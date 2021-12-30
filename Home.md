@@ -1,0 +1,62 @@
+## TODO
+- fix `$this->assertSame( 11, $iterator->current() );`
+- set up WP testing environment (+ Docker)
+- write tests for interaction with WP DB data (wp_posts / wp_users / wp_terms)
+
+## Under the hood
+- [x] batching logic
+- [ ] stop_the_insanity function --- **WIP**
+- ~~wp loop functions (if WP_Query is used)~~ --- I think it's not necessary
+
+## Questions
+- should it use WP Loop functionality
+    - $wp_query->have_posts()
+    - $wp_query->the_post()
+    - setup_post_data()
+- how to get total number to manage fetching paginated data
+    - just to check when in some moment next page query returns 0 items ???
+        - and maybe provide optional `::set_count_callback()`method (if is set, use it instead of +1 query in main loop)
+- do we need fluent interfaces?
+
+## Examples
+- https://github.com/10up/ElasticPress/blob/62ca2ee8803bf6ff36aa10949f2662e62f294d03/includes/classes/Command.php#L1220
+- https://github.com/woocommerce/action-scheduler/blob/7f4aaf0e011bb0b41b266afd479f6935a495231b/classes/WP_CLI/ActionScheduler_WPCLI_QueueRunner.php#L181
+    - https://github.com/woocommerce/action-scheduler/blob/7f4aaf0e01/classes/ActionScheduler_DataController.php#L130
+- https://wpscholar.com/blog/creating-better-wordpress-loop/
+    - https://github.com/wp-forge/wp-loop
+
+## Docs
+- https://www.php.net/manual/en/language.generators.overview.php
+    - https://www.php.net/manual/en/class.generator.php
+- https://www.php.net/manual/en/language.oop5.iterations.php
+- https://www.php.net/manual/en/class.iterator.php
+- [php.net - array functions](https://www.php.net/manual/en/function.next.php)
+- [php.net - foreach](https://www.php.net/manual/en/control-structures.foreach.php)
+- [php.net - callable](https://www.php.net/manual/en/language.types.callable.php)
+    - https://habr.com/ru/post/259991/
+
+## Misc
+- https://actionscheduler.org/
+    - https://github.com/woocommerce/action-scheduler
+- https://github.com/techcrunch/wp-async-task
+    - https://torquemag.io/2016/01/use-asynchronous-php-wordpress/
+- `php call object callable property`
+    - https://stackoverflow.com/a/34169163
+- `header('X-WP-Collections: enabled' );`
+
+## Docker
+- [Official WP Docker image](https://hub.docker.com/_/wordpress)
+- Lando (3k)
+    - [Github](https://github.com/lando/lando)
+    - [Docs](https://docs.lando.dev/config/wordpress.html)
+    - [Site](https://lando.dev/)
+- Wodby (0.6k)
+    - [Github](https://github.com/wodby/docker4wordpress)
+    - [Docs](https://wodby.com/docs/1.0/stacks/wordpress/local/)
+- WP Local Docker (by 10up, 0.3k)
+    - [Github](https://github.com/10up/wp-local-docker-v2)
+
+## PHPUnit
+- https://phpunit.de/getting-started/phpunit-9.html
+- https://github.com/WordPress/wordpress-develop/blob/master/composer.json
+- https://github.com/Yoast/PHPUnit-Polyfills/blob/develop/composer.json
