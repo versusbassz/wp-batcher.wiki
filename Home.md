@@ -35,6 +35,7 @@
 - [php.net - foreach](https://www.php.net/manual/en/control-structures.foreach.php)
 - [php.net - callable](https://www.php.net/manual/en/language.types.callable.php)
     - https://habr.com/ru/post/259991/
+- [php.net - memory_get_usage()](https://www.php.net/manual/en/function.memory-get-usage.php)
 
 ## Misc
 - https://actionscheduler.org/
