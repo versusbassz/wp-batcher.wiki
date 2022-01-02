@@ -1,5 +1,6 @@
 ## TODO
 - [ ] fix `$this->assertSame( 11, $iterator->current() );`
+- [ ] publish the package on packagist.org + add "Installation" section to the README.md
 - [x] `stop_the_insanity` function
 - write tests for interaction with WP DB data
     - [x] wp entities (posts, users, terms)
