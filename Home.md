@@ -1,13 +1,13 @@
 ## TODO
 - [ ] fix `$this->assertSame( 11, $iterator->current() );`
-- [ ] `stop_the_insanity` function
+- [x] `stop_the_insanity` function
 - write tests for interaction with WP DB data
     - [x] wp entities (posts, users, terms)
     - [x] custom entities
 
 ## Under the hood
 - [x] batching logic
-- [ ] stop_the_insanity function --- **WIP**
+- [x] implement `stop_the_insanity` function
 - ~~wp loop functions (if WP_Query is used)~~ --- I think it's not necessary
 
 ## Questions
