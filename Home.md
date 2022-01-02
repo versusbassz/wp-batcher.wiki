@@ -21,8 +21,9 @@
 - do we need fluent interfaces?
 
 ## Examples
-- https://github.com/10up/ElasticPress/blob/62ca2ee8803bf6ff36aa10949f2662e62f294d03/includes/classes/Command.php#L1220
-- https://github.com/woocommerce/action-scheduler/blob/7f4aaf0e011bb0b41b266afd479f6935a495231b/classes/WP_CLI/ActionScheduler_WPCLI_QueueRunner.php#L181
+- ElasticPress - [link](https://github.com/10up/ElasticPress/blob/62ca2ee8803bf6ff36aa10949f2662e62f294d03/includes/classes/Command.php#L1220)
+    - `git checkout 2.5` to look at history of `stop_the_insanity()` method
+- ActionSheduler (by WooCommerce) - [link](https://github.com/woocommerce/action-scheduler/blob/7f4aaf0e011bb0b41b266afd479f6935a495231b/classes/WP_CLI/ActionScheduler_WPCLI_QueueRunner.php#L181)
     - https://github.com/woocommerce/action-scheduler/blob/7f4aaf0e01/classes/ActionScheduler_DataController.php#L130
 - https://wpscholar.com/blog/creating-better-wordpress-loop/
     - https://github.com/wp-forge/wp-loop
