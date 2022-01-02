@@ -29,6 +29,7 @@
     - [the plase the free_memory() is called](https://github.com/woocommerce/action-scheduler/blob/7f4aaf0e011bb0b41b266afd479f6935a495231b/classes/WP_CLI/ActionScheduler_WPCLI_QueueRunner.php#L181)
 - 10up guide: [link](https://10up.github.io/Engineering-Best-Practices/migrations/)
     - see "Tips to speed up migrations" section especially
+- wp.com VIP: [vip_reset_local_object_cache()](https://github.com/Automattic/vip-go-mu-plugins-built/blob/master/vip-helpers/vip-caching.php#L733)
 - https://wpscholar.com/blog/creating-better-wordpress-loop/
     - https://github.com/wp-forge/wp-loop
 
