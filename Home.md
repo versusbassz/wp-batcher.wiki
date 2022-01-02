@@ -23,7 +23,7 @@
 ## Examples
 - ElasticPress
     - [stop_the_insanity() method](https://github.com/10up/ElasticPress/blob/62ca2ee8803bf6ff36aa10949f2662e62f294d03/includes/classes/Command.php#L1220)
-    - `git checkout 2.5` to look at history of `stop_the_insanity()` method
+    - `git checkout 2.5` to look at the original history of `stop_the_insanity()` method
 - ActionSheduler (by WooCommerce)
     - [free_memory() method](https://github.com/woocommerce/action-scheduler/blob/7f4aaf0e01/classes/ActionScheduler_DataController.php#L130)
     - [the plase the free_memory() is called](https://github.com/woocommerce/action-scheduler/blob/7f4aaf0e011bb0b41b266afd479f6935a495231b/classes/WP_CLI/ActionScheduler_WPCLI_QueueRunner.php#L181)
