@@ -21,7 +21,8 @@
 - do we need fluent interfaces?
 
 ## Examples
-- ElasticPress - [link](https://github.com/10up/ElasticPress/blob/62ca2ee8803bf6ff36aa10949f2662e62f294d03/includes/classes/Command.php#L1220)
+- ElasticPress
+    - [stop_the_insanity() method](https://github.com/10up/ElasticPress/blob/62ca2ee8803bf6ff36aa10949f2662e62f294d03/includes/classes/Command.php#L1220)
     - `git checkout 2.5` to look at history of `stop_the_insanity()` method
 - ActionSheduler (by WooCommerce)
     - [free_memory() method](https://github.com/woocommerce/action-scheduler/blob/7f4aaf0e01/classes/ActionScheduler_DataController.php#L130)
