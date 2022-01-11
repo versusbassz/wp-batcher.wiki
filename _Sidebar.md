@@ -1,5 +1,8 @@
 ## Navigation
-- [Home](https://github.com/versusbassz/wp-batcher/wiki/Home)
-- [Class WpBatcher](https://github.com/versusbassz/wp-batcher/wiki/Class-WpBatcher)
----
-- [dev-notes](https://github.com/versusbassz/wp-batcher/wiki/dev-notes)
+[Home](https://github.com/versusbassz/wp-batcher/wiki/Home)  
+  
+[Class WpBatcher](https://github.com/versusbassz/wp-batcher/wiki/Class-WpBatcher)  
+[Class CallbackIterator](https://github.com/versusbassz/wp-batcher/wiki/Class-CallbackIterator)  
+[Class BaseIterator](https://github.com/versusbassz/wp-batcher/wiki/Class-BaseIterator)  
+  
+[dev-notes](https://github.com/versusbassz/wp-batcher/wiki/dev-notes)  
