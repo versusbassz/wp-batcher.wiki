@@ -1,4 +1,2 @@
-## Footer
-- item1
-- item1
+## Navigation
 - [Class WpBatcher](https://github.com/versusbassz/wp-batcher/wiki/Class-WpBatcher)
