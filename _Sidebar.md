@@ -1,4 +1,4 @@
 ## Footer
 - item1
 - item1
-- [Class WpBatcher](./class-batcher.md)
+- [Class WpBatcher](Class%20WpBatcher.md)
