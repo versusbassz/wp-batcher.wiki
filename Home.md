@@ -5,3 +5,8 @@
 
 ## When you need it
 ...
+
+## Installation (move to README.md)
+```shell
+composer install versusbassz/wp-batcher 0.1.*
+```
