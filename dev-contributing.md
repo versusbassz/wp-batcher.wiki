@@ -1,4 +1,4 @@
-## For development
+## How to run tests
 1. `make build-dev`
 2. `make run`
 3. To run tests:
