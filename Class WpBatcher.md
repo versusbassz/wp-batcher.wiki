@@ -1,3 +1,3 @@
-# Class WpBatcher
+## Class WpBatcher
 
 content
