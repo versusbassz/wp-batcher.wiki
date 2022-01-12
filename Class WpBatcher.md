@@ -1,4 +1,4 @@
-## The example of usage
+## How to use
 ```php
 use \Versusbassz\WpBatcher\WpBatcher;
 
@@ -78,3 +78,6 @@ $iterator = WP_Batcher::callback( function ( $paged, $items_per_page ) {
     return $query->posts;
 } );
 ```
+
+## Source code
+https://github.com/versusbassz/wp-batcher/blob/main/src/WpBatcher.php
