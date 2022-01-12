@@ -46,7 +46,8 @@ $iterator = (new CallbackIterator())
 ```
 
 ## Source code
-https://github.com/versusbassz/wp-batcher/blob/main/src/CallbackIterator.php
+- https://github.com/versusbassz/wp-batcher/blob/main/src/CallbackIterator.php - the wrapper over `BaseIterator`
+- https://github.com/versusbassz/wp-batcher/blob/main/src/BaseIterator.php - all the logic is here
 
 ## Debugging
 To dump the internal state of an iterator object:
