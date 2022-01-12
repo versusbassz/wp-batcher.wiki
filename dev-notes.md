@@ -46,6 +46,7 @@ There is a big chance that this info is useless for you and you don't need to re
 - 10up guide: [link](https://10up.github.io/Engineering-Best-Practices/migrations/)
     - see "Tips to speed up migrations" section especially
 - wp.com VIP: [vip_reset_local_object_cache()](https://github.com/Automattic/vip-go-mu-plugins-built/blob/master/vip-helpers/vip-caching.php#L733)
+- wp-core phpunit-tests: [\WP_UnitTestCase_Base::flush_cache()](https://github.com/WordPress/wordpress-develop/blob/5.9/tests/phpunit/includes/abstract-testcase.php#L361)
 - https://wpscholar.com/blog/creating-better-wordpress-loop/
     - https://github.com/wp-forge/wp-loop
 
