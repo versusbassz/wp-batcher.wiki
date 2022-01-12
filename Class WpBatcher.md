@@ -55,8 +55,9 @@ WpBatcher::get_comments( $args = [] ): CallbackIterator;
 ```
 
 ## WpBatcher::callback()
-If the current wrapper methods are not enough, you use this method.  
-It's just a simple wrapper to initialize raw `CallbackIterator` with all default Features and to write less code. 
+If the current wrapper methods are not enough, you can use this method.  
+It's just a simple wrapper to initialize raw [CallbackIterator](https://github.com/versusbassz/wp-batcher/wiki/Class-CallbackIterator)
+with all default [Features](https://github.com/versusbassz/wp-batcher/wiki/Features) and to write less code. 
 
 The example of usage:
 ```php
@@ -77,6 +78,10 @@ $iterator = WP_Batcher::callback( function ( $paged, $items_per_page ) {
 
     return $query->posts;
 } );
+
+foreach ( $iterator as $cur_post ) {
+	// payload
+}
 ```
 
 ## Source code
