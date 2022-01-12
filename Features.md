@@ -1,7 +1,13 @@
-content - Features
+TODO
 
-what are they in general
+## What are Features in general
+...
 
-## classname
+## The default Features 
+
+### classname
 - what does it do
 - what methods of Cleaners class are used
+
+## Creating custom Feature
+...

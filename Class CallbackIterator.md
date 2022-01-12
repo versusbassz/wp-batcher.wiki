@@ -5,7 +5,7 @@ use \Versusbassz\WpBatcher\CallbackIterator;
 
 $iterator = (new CallbackIterator())
 	// Provide a callback that will fetch data you want to iterate over.
-	// Pls, pay attention to its signature (parameters).
+	// Pls, pay attention to the signature (parameters) of the callback
 	->set_fetcher( function ( $paged, $items_per_page ) {
 		$query = new \WP_Query( [
 			'post_type' => [ 'post' ],
@@ -29,12 +29,14 @@ $iterator = (new CallbackIterator())
 	// Default value: 0 (No limit)
 	->set_limit( 1000 )
 
-	// Suspend WP cache addition before a loop
-	// and unsuspend it when the loop has been finished.
-	// It's disabled by default.
+	// Suspends WP cache addition (it's done before a cycle)
+	// and unsuspends it when the cycle has got finished.
+	// Switchs off ->use_cache_clearing() logic.
+	// Disabled by default.
 	->use_cache_suspending()
 	
-	// TODO
+	// Clears object cache before fetching each chunk of items (except 1st chunk)
+	// Enabled by default.
 	->use_cache_clearing();
 
 	foreach ( $iterator as $post ) {
@@ -46,12 +48,12 @@ $iterator = (new CallbackIterator())
 ## Debugging
 To dump the internal state of an iterator object:
 ```
-$iterator->dump();
-// returns an array of "prop name" => "prop value"
+$state = $iterator->dump();
+// $state is an assoc array ("prop name" => "prop value")
 ```
 
 ## Adding, removing features
-...
+TODO
 
-## Ignoring parameters of the callback (hacky)
-...
+## Ignoring parameters of a callback (hacky)
+TODO
