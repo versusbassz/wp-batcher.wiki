@@ -3,6 +3,8 @@ There is a big chance that this info is useless for you and you don't need to re
 
 ## TODO in docs
 - [ ] Ignoring parameters of a callback (hacky)
+- [ ] it's for usage in CLI SAPI
+- [ ] it does more actions than just `wp_suspend_cache_addition()`
 
 ## Under the hood
 - [x] batching logic
