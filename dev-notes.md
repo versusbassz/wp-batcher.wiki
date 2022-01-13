@@ -5,6 +5,7 @@ There is a big chance that this info is useless for you and you don't need to re
 - [ ] Ignoring parameters of a callback (hacky)
 - [ ] it's for usage in CLI SAPI
 - [ ] it does more actions than just `wp_suspend_cache_addition()`
+- [ ] building custom WpBatcher::callback() function for different default settings/Features.
 
 ## Under the hood
 - [x] batching logic
