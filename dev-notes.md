@@ -3,9 +3,13 @@ There is a big chance that this info is useless for you and you don't need to re
 
 ## TODO in docs
 - [ ] Ignoring parameters of a callback (hacky)
-- [ ] it's for usage in CLI SAPI
+- [ ] it's for usage in CLI SAPI (wp-cli)
 - [ ] it does more actions than just `wp_suspend_cache_addition()`
 - [ ] building custom WpBatcher::callback() function for different default settings/Features
+- [ ] mention sources of ideas/inspiration (ElasticPress, etc.)
+
+## TODO in the project
+- docblocks everywhere
 
 ## Under the hood
 - [x] batching logic
@@ -55,6 +59,10 @@ There is a big chance that this info is useless for you and you don't need to re
 - wp-core phpunit-tests: [\WP_UnitTestCase_Base::flush_cache()](https://github.com/WordPress/wordpress-develop/blob/5.9/tests/phpunit/includes/abstract-testcase.php#L361)
 - https://wpscholar.com/blog/creating-better-wordpress-loop/
     - https://github.com/wp-forge/wp-loop
+- https://github.com/gdarko/wp-batch-processing (same as my library but targeted to UI, it's not a problem right now)
+- https://packagist.org/packages/matthiasweb/wpdb-batch
+- https://github.com/Seravo/wp-custom-bulk-actions
+- 
 
 ## Docker
 - [Official WP Docker image](https://hub.docker.com/_/wordpress)
