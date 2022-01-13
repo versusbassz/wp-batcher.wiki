@@ -80,3 +80,30 @@ There is a big chance that this info is useless for you and you don't need to re
 - https://phpunit.de/getting-started/phpunit-9.html
 - https://github.com/WordPress/wordpress-develop/blob/master/composer.json
 - https://github.com/Yoast/PHPUnit-Polyfills/blob/develop/composer.json
+
+## Trash
+```php
+// add_action( 'init', ...)
+// if defined( 'WP_CLI' ) ...
+// WP_CLI::add_command( "vs test", ...
+    dump( "Hello" );
+
+    dump( memory_get_usage() );
+
+//		$users = get_users([]);
+    $users = \Versusbassz\WpBatcher\WpBatcher::get_users([]);
+
+    $real_count = 0;
+
+    foreach ( $users as $user ) {
+        ++$real_count;
+    }
+
+    dump( count( $users ) );
+    dump( $real_count );
+
+    dump( memory_get_usage() );
+    dump( memory_get_peak_usage() );
+
+    WP_CLI::success( 'Command finished' );
+```
