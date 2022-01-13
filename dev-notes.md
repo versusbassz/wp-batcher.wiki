@@ -1,6 +1,9 @@
 This page contains just random notes of the maintainer.  
 There is a big chance that this info is useless for you and you don't need to read that.
 
+## TODO in docs
+- [ ] Ignoring parameters of a callback (hacky)
+
 ## Under the hood
 - [x] batching logic
 - [x] implement `stop_the_insanity` function

@@ -57,7 +57,18 @@ $state = $iterator->dump();
 ```
 
 ## Adding, removing features
-TODO
+[About Features](https://github.com/versusbassz/wp-batcher/wiki/Features)
 
-## Ignoring parameters of a callback (hacky)
-TODO
+```php
+use \Versusbassz\WpBatcher\CallbackIterator;
+use \Versusbassz\WpBatcher\Feature\CacheCleaner;
+use \Versusbassz\WpBatcher\Feature\WpActionsRestorer;
+
+$iterator = (new CallbackIterator())
+    ->set_fetcher( /* callback here */ )
+    ->add_feature( (new CacheCleaner ) )
+    ->add_feature( (new WpActionsRestorer ) );
+
+// removing (only before $iterator starts)
+$iterator->remove_feature( WpActionsRestorer::class );
+```
