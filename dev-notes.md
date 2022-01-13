@@ -62,7 +62,7 @@ There is a big chance that this info is useless for you and you don't need to re
 - https://github.com/gdarko/wp-batch-processing (same as my library but targeted to UI, it's not a problem right now)
 - https://packagist.org/packages/matthiasweb/wpdb-batch
 - https://github.com/Seravo/wp-custom-bulk-actions
-- 
+- https://github.com/deliciousbrains/wp-background-processing/
 
 ## Docker
 - [Official WP Docker image](https://hub.docker.com/_/wordpress)
