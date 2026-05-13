@@ -9,7 +9,7 @@
 ## How to release
 A version looks like `1.2.3` (semver).
 
-- change version in `composer.json`
+- ~~change version in `composer.json`~~
 - commit
 - `git checkout {release-branch/commit}`
 - `git tag -a {version} -m "{version}"`
