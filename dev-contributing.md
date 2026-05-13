@@ -10,5 +10,7 @@
 A version looks like `1.2.3` (semver).
 
 - `git checkout main`
-- `git tag -a {version} -m "{version}"`
+- change version in "Installation" section of `README.md`
+- commit the change with commit message: `version x.x.x` (semver)
+- `git tag -a {version} -m "{version}" {commit_hash}`
 - `git push origin {version}`
